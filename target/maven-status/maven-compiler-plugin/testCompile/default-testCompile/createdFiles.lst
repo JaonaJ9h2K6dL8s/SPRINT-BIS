@@ -1,0 +1,5 @@
+com\sprintbis\controller\UserControllerTest.class
+com\sprintbis\aspect\ControllerValidationAspectTest$InactiveController.class
+com\sprintbis\aspect\ControllerValidationAspectTest$InvalidController.class
+com\sprintbis\aspect\ControllerValidationAspectTest.class
+com\sprintbis\aspect\ControllerValidationAspectTest$ValidController.class

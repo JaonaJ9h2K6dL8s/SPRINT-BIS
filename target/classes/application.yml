@@ -1,0 +1,37 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: sprint-bis-project
+  
+  # Configuration pour servir les ressources statiques à la racine
+  web:
+    resources:
+      static-locations: classpath:/static/
+      add-mappings: true
+  
+  # Configuration pour le développement
+  devtools:
+    restart:
+      enabled: true
+    livereload:
+      enabled: true
+
+# Configuration personnalisée pour Sprint BIS
+sprintbis:
+  annotation:
+    validation:
+      enabled: true
+      strict-mode: true
+    error-handling:
+      custom-404: true
+      detailed-messages: true
+
+# Configuration des logs
+logging:
+  level:
+    com.sprintbis: DEBUG
+    org.springframework.web: INFO
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} - %msg%n"

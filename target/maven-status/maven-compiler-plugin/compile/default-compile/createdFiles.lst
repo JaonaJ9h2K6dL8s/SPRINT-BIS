@@ -1,0 +1,13 @@
+com\sprintbis\controller\InvalidController.class
+com\sprintbis\service\UserService.class
+com\sprintbis\controller\ApiRootController.class
+com\sprintbis\SprintBisApplication.class
+com\sprintbis\annotation\ValidatedController.class
+com\sprintbis\exception\InvalidControllerException.class
+com\sprintbis\controller\UserController.class
+com\sprintbis\controller\HomeController.class
+com\sprintbis\model\User.class
+com\sprintbis\config\CustomErrorController.class
+com\sprintbis\aspect\ControllerValidationAspect.class
+com\sprintbis\controller\SystemController.class
+com\sprintbis\exception\GlobalExceptionHandler.class
